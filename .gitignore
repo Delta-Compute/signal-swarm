@@ -1,0 +1,15 @@
+# Secrets — your bearer token lands here via register.py --save
+.env
+examples/.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
